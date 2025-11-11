@@ -7,10 +7,10 @@ char	*ft_strchr(const char *s, int c)
     while (s && s[i])
     {
         if (s[i] == (char)c)
-            return (char*)(s + i);
+            return ((char*)(s + i));
         i++;
     }
     if (c == '\0')
-        return (char*)(s + i);
-    return NULL;
+        return ((char*)(s + i));
+    return (NULL);
 }

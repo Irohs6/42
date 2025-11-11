@@ -3,16 +3,16 @@
 void	*ft_memmove(void *dst, const void *src, size_t len)
 {
     size_t i;
-    unsigned char *d;
+    unsigned char *copy;
     const unsigned char *s;
-    d = (unsigned char *)dst;
+    copy = (unsigned char *)dst;
     s = (const unsigned char *)src;
-    if (d < (unsigned char*)s)
+    if (copy < (unsigned char*)s)
     {
         i = 0;
         while (i < len)
         {
-            d[i] = s[i];
+            copy[i] = s[i];
             i++;
         }
     }
@@ -22,7 +22,7 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
         while (i > 0)
         {
             i--;
-            d[i] = s[i];
+            copy[i] = s[i];
         }
     }
     return dst;

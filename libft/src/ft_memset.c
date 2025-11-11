@@ -1,15 +1,15 @@
 #include "libft.h"
 
-void	*ft_memset(void *b, int c, size_t len)
+void	*ft_memset(void *s, int c, size_t n)
 {
-    unsigned char *p;
+    unsigned char *str;
     size_t i;
-    p = (unsigned char *)b;
+    str = (unsigned char *)s;
     i = 0;
-    while (i < len)
+    while (i < n)
     {
-        p[i] = (unsigned char)c;
+        str[i] = (unsigned char)c;
         i++;
     }
-    return b;
+    return str;
 }

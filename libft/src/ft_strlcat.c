@@ -7,7 +7,8 @@ size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
     size_t i;
     dlen = ft_strlen(dst);
     slen = ft_strlen(src);
-    if (dstsize <= dlen) return dstsize + slen;
+    if (dstsize <= dlen) 
+        return (dstsize + slen);
     i = 0;
     while (dlen + i + 1 < dstsize && src[i])
     {
@@ -15,5 +16,5 @@ size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
         i++;
     }
     dst[dlen + i] = '\0';
-    return dlen + slen;
+    return (dlen + slen);
 }
