@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "gcc build active file",
+      "type": "shell",
+      "command": "gcc \"${file}\" -Wall -Wextra -Werror -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\"",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always" },
+      "problemMatcher": []
+    }
+  ]
+}
